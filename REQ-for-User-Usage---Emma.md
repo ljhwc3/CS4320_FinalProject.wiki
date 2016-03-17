@@ -1,4 +1,0 @@
-Users:
-Individuals
-Companies
-Universities 
