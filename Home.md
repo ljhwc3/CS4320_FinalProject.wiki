@@ -1,3 +1,5 @@
+Group 13: Team Pterodactyl
+
 Welcome to the CS4320_FinalProject wiki!
 Members: Luke Hassler, Jackson Chandler, Emma Schiermeier, Reem Alharbi, Corinne Mead, Nathaniel Callahan
 
